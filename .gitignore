@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Raw data and large intermediate files (never push these)
+*.nii
+*.nii.gz
+data/
+data25/
+project_results.zip
+
+# Duplicate weights file (the checkpoint already contains the same model)
+best_unet_v2_weights.pth
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,13 @@
+# Python 3.9 - 3.12 is recommended.
+#
+# For a CPU-only machine you can install a smaller PyTorch build first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.40
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+opencv-python-headless>=4.8
+nibabel>=5.0
+segmentation-models-pytorch>=0.3.3
