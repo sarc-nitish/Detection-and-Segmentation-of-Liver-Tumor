@@ -2,7 +2,11 @@
 
 Automatic liver and liver-tumor segmentation on abdominal CT scans, with tumor detection (bounding boxes) derived from the predicted masks. The project uses a U-Net with a pretrained ResNet34 encoder, trained on the LiTS17 dataset, and ships with an interactive Streamlit demo.
 
-> **Disclaimer:** This is a research and educational prototype. It is not a medical device and must not be used for diagnosis or any clinical decision.
+
+## Live Demo
+
+**Live Link:** [Open in Streamlit](https://detection-and-segmentation-of-liver-tumor.streamlit.app/)
+
 
 ---
 
