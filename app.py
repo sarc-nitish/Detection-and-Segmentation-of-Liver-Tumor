@@ -360,8 +360,8 @@ with tab_infer:
     if input_mode.startswith("CT volume"):
         uploaded = st.file_uploader(
             "Upload a CT volume (NIfTI)", type=["nii", "gz"],
-            help="Use a LiTS-style volume such as volume-0.nii. For large files start the app with "
-                 "--server.maxUploadSize 1024.",
+            max_upload_size=500,  # MB
+            help="Use a LiTS-style volume such as volume-0.nii (max 500 MB).",
         )
         if uploaded is None:
             st.info("Upload a CT volume to start. Any `volume-*.nii` file from the LiTS dataset works.")
